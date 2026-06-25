@@ -1,0 +1,90 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "Registered user profile information",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Unique user credentials ID"
+        },
+        "name": {
+          "type": "string",
+          "description": "Aesthetic display name"
+        },
+        "email": {
+          "type": "string",
+          "description": "Authorized email address of user"
+        },
+        "createdAt": {
+          "type": "string",
+          "description": "UTC timestamp of profile creation"
+        }
+      },
+      "required": ["uid", "name", "email", "createdAt"]
+    },
+    "Booking": {
+      "title": "Booking",
+      "description": "Scheduled interactive demo class reservation",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique appointment identifier"
+        },
+        "studentName": {
+          "type": "string",
+          "description": "Input name for scheduled cohort"
+        },
+        "studentEmail": {
+          "type": "string",
+          "description": "Verified student email address"
+        },
+        "studentPhone": {
+          "type": "string",
+          "description": "Primary student contact digits"
+        },
+        "courseId": {
+          "type": "string",
+          "description": "Selected course identifier"
+        },
+        "slotTime": {
+          "type": "string",
+          "description": "Chronological timing offset"
+        },
+        "bookingDate": {
+          "type": "string",
+          "description": "Reserved calendar date"
+        },
+        "category": {
+          "type": "string",
+          "description": "Academic course category classification"
+        },
+        "userId": {
+          "type": "string",
+          "description": "Authenticated owner creator identity ID"
+        },
+        "notes": {
+          "type": "string",
+          "description": "Freeform goals and queries"
+        },
+        "createdAt": {
+          "type": "string",
+          "description": "UTC date string of booking submission"
+        }
+      },
+      "required": ["id", "studentName", "studentEmail", "studentPhone", "courseId", "slotTime", "bookingDate", "category", "userId", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "User",
+      "description": "Registered profiles synced on sign-up"
+    },
+    "/bookings/{bookingId}": {
+      "schema": "Booking",
+      "description": "Secured user reservations"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Tech Gurucool",
+  "description": "A premium, modern web platform for Tech Gurucool coaching institute, featuring comprehensive course listings, faculty profiles, interactive scroll effects, and a custom demo-booking system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
